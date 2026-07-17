@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Module 12 - Theory Questions</title>
+</head>
+<body>
+
+  <h1>Module 12 Assignment - Theory Questions</h1>
+
+  <!-- V8 Engine -->
+  <h2>V8 Engine</h2>
+
+  <h3>1. What is the V8 Engine?</h3>
+  <p>V8 Engine is a JavaScript engine developed by Google. It is written in C++ and is used in Google Chrome and Node.js. V8 Engine converts JavaScript code into machine code so that the computer can understand and execute it directly.</p>
+
+  <h3>2. Why is the V8 Engine important for Node.js?</h3>
+  <p>V8 Engine is the core of Node.js. Without V8, Node.js cannot run JavaScript on the server side. V8 allows Node.js to execute JavaScript code outside of the browser, which makes it possible to build server-side applications using JavaScript.</p>
+
+  <h3>3. What is the main responsibility of the V8 Engine?</h3>
+  <p>The main responsibility of the V8 Engine is to compile and execute JavaScript code. It converts JavaScript into machine code using Just-In-Time (JIT) compilation, which makes the execution very fast.</p>
+
+  <!-- Execution -->
+  <h2>Execution</h2>
+
+  <h3>4. What is the difference between Synchronous and Asynchronous execution?</h3>
+  <p>
+    <strong>Synchronous:</strong> Code executes line by line. Each line must finish before the next one starts. If one task takes a long time, everything else has to wait.<br><br>
+    <strong>Asynchronous:</strong> Code does not wait for a task to finish. It moves on to the next line and comes back to the delayed task when it is ready. This makes programs faster and more efficient.
+  </p>
+
+  <h3>5. What is the Call Stack?</h3>
+  <p>The Call Stack is a data structure that keeps track of function calls in a program. When a function is called, it is added (pushed) to the top of the stack. When the function finishes, it is removed (popped) from the stack. JavaScript executes one function at a time using the Call Stack.</p>
+
+  <!-- Event Loop -->
+  <h2>Event Loop</h2>
+
+  <h3>6. What is the Event Loop?</h3>
+  <p>The Event Loop is a mechanism in Node.js that allows asynchronous operations to be executed. It continuously checks if the Call Stack is empty. If the Call Stack is empty, it takes tasks from the Callback Queue and pushes them to the Call Stack for execution.</p>
+
+  <h3>7. Why is the Event Loop needed in Node.js?</h3>
+  <p>Node.js is single-threaded, meaning it can only do one thing at a time. The Event Loop is needed so that Node.js can handle multiple asynchronous tasks (like file reading, network requests) without blocking the main thread. It makes Node.js non-blocking and efficient.</p>
+
+  <h3>8. How does the Event Loop help execute asynchronous code?</h3>
+  <p>When an asynchronous task (like setTimeout) is called, Node.js sends it to libuv to handle. Meanwhile, the main thread continues executing other code. When the async task is complete, its callback function is placed in the Callback Queue. The Event Loop checks if the Call Stack is empty, and if so, moves the callback from the queue to the Call Stack for execution.</p>
+
+  <!-- libuv -->
+  <h2>libuv</h2>
+
+  <h3>9. What is libuv?</h3>
+  <p>libuv is a C library used by Node.js to handle asynchronous I/O operations. It provides the Event Loop, thread pool, and other features that allow Node.js to perform non-blocking operations like file system access, networking, and timers.</p>
+
+  <h3>10. What types of tasks are handled by libuv?</h3>
+  <p>libuv handles the following types of tasks:
+    <ul>
+      <li>File system operations (reading/writing files)</li>
+      <li>Network operations (HTTP requests, TCP/UDP)</li>
+      <li>Timers (setTimeout, setInterval)</li>
+      <li>DNS lookups</li>
+      <li>Child processes</li>
+    </ul>
+  </p>
+
+</body>
+</html>
